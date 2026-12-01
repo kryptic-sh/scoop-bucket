@@ -1,12 +1,12 @@
 {
-  "version": "0.13.8",
+  "version": "0.13.9",
   "description": "btop-style GPU monitor TUI — NVIDIA, AMD, Intel, Apple Silicon",
   "homepage": "https://github.com/kryptic-sh/gpur",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/gpur/releases/download/v0.13.8/gpur-v0.13.8-x86_64-pc-windows-msvc.zip",
-      "hash": "e5562e6f2e74092b581f6fbf9f30634ad0dc32f908e1ec66343e2af01e349857"
+      "url": "https://github.com/kryptic-sh/gpur/releases/download/v0.13.9/gpur-v0.13.9-x86_64-pc-windows-msvc.zip",
+      "hash": "2097bb4deb99525ef11f1f19fbc81be8111c029f2d522140a8afc02c50d8e495"
     }
   },
   "bin": "gpur.exe",
