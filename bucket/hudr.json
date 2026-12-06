@@ -1,12 +1,12 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Fast (<2 ms), zero-fork, cross-platform LLM statusline renderer in Rust",
   "homepage": "https://github.com/kryptic-sh/hudr",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/hudr/releases/download/v0.3.0/hudr-v0.3.0-x86_64-pc-windows-msvc.zip",
-      "hash": "bcd4389e16b3f36ca6a580e568169b7817a2ed90f0f129811f428e920d9c9218"
+      "url": "https://github.com/kryptic-sh/hudr/releases/download/v0.3.1/hudr-v0.3.1-x86_64-pc-windows-msvc.zip",
+      "hash": "3a9dc8d062ef3a78283c8e6051ee89542cc8be8608a8fe9e61c870eadedf2980"
     }
   },
   "bin": "hudr.exe",
