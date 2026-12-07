@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Machine-wide readers/writer lock between heavy agent work and performance measurements",
   "homepage": "https://github.com/kryptic-sh/gatr",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.1.0/gatr-v0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": "cb6a9356c882d9d5b41e9db943297bc41aec885d60ce5f573aea9307cfe5a5b7"
+      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.1.1/gatr-v0.1.1-x86_64-pc-windows-msvc.zip",
+      "hash": "0340e3470ce50715cdb1c9806c5169cf36a4f3876f47e63751159c0a7f64a73c"
     },
     "arm64": {
-      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.1.0/gatr-v0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": "f041f01e34386e7ba7b4fe50ea4483e61a4f981d4651eea78fdb9ac9d2fae3b0"
+      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.1.1/gatr-v0.1.1-aarch64-pc-windows-msvc.zip",
+      "hash": "70ff55c11560aacf449f31e64dd4076b30deea77c5da44839e74692454365ed3"
     }
   },
   "bin": "gatr.exe",
