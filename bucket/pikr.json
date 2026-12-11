@@ -1,13 +1,13 @@
 {
-  "version": "0.10.4",
+  "version": "0.10.5",
   "description": "Vim-modal application launcher — rofi replacement.",
   "homepage": "https://github.com/kryptic-sh/pikr",
   "license": "MIT",
   "depends": "nerd-fonts/Hack-NF",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/pikr/releases/download/v0.10.4/pikr-v0.10.4-x86_64-pc-windows-msvc.zip",
-      "hash": "ed42d746eba41b730515d18b6f0fcff6afeb09d95b200e07905afcb6897df71d"
+      "url": "https://github.com/kryptic-sh/pikr/releases/download/v0.10.5/pikr-v0.10.5-x86_64-pc-windows-msvc.zip",
+      "hash": "a40b9313773aa2107e94e7a16849088a1741ebd2e86fdac100d5e1005ba060ca"
     }
   },
   "bin": "pikr.exe",
