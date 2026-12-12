@@ -1,12 +1,12 @@
 {
-  "version": "0.46.0",
+  "version": "0.47.0",
   "description": "Vim-modal terminal editor: standalone TUI built on the hjkl engine",
   "homepage": "https://hjkl.kryptic.sh/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/hjkl/releases/download/v0.46.0/hjkl-v0.46.0-x86_64-pc-windows-msvc.zip",
-      "hash": "6e5f399877df209ff9aadfb7870ed14c78f34c40acd2228980d2d2c7a327f89b"
+      "url": "https://github.com/kryptic-sh/hjkl/releases/download/v0.47.0/hjkl-v0.47.0-x86_64-pc-windows-msvc.zip",
+      "hash": "7c18d67ad0b21f64b7f189cefb850bbfa0c67f358c7a0e762bd10446bd070988"
     }
   },
   "bin": "hjkl.exe",
