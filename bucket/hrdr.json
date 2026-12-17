@@ -1,12 +1,12 @@
 {
-  "version": "0.28.0",
+  "version": "0.29.0",
   "description": "herder — fast, agentic coding harness for OpenAI-compatible models",
   "homepage": "https://github.com/kryptic-sh/hrdr",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/hrdr/releases/download/v0.28.0/hrdr-v0.28.0-x86_64-pc-windows-msvc.zip",
-      "hash": "8acb7f5c48f44c00c563c1ba7927692e489f9ea81d30640cfb1d40e7fa0bb522"
+      "url": "https://github.com/kryptic-sh/hrdr/releases/download/v0.29.0/hrdr-v0.29.0-x86_64-pc-windows-msvc.zip",
+      "hash": "6ca54c2a9d511aa094c75a89573c4825b2541f9cf4af39eb79284ac470b2bb2f"
     }
   },
   "bin": "hrdr.exe",
