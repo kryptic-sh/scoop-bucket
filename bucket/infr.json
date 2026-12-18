@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Pure-Rust LLM inference engine with an OpenAI-compatible server",
   "homepage": "https://github.com/kryptic-sh/infr",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/infr/releases/download/v0.8.0/infr-v0.8.0-x86_64-pc-windows-msvc.zip",
-      "hash": "cb1bd3699a82c3a178a00609e19113d5247c0f5b22bc96aa7eb19999dc07ed6b"
+      "url": "https://github.com/kryptic-sh/infr/releases/download/v0.9.0/infr-v0.9.0-x86_64-pc-windows-msvc.zip",
+      "hash": "b958e3a9df837a9e9db7e522e4d1706e0e8801dc7997c8e190cc989bcef9d2a7"
     }
   },
   "bin": "infr.exe",
