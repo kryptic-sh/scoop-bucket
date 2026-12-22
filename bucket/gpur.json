@@ -1,15 +1,16 @@
 {
-  "version": "0.14.1",
-  "description": "btop-style GPU monitor TUI — NVIDIA, AMD, Intel, Apple Silicon",
-  "homepage": "https://github.com/kryptic-sh/gpur",
+  "version": "0.15.0",
+  "description": "Btop-style GPU monitor TUI for NVIDIA, AMD, Intel and Apple Silicon",
+  "homepage": "https://www.kryptic.sh/projects/gpur/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/gpur/releases/download/v0.14.1/gpur-v0.14.1-x86_64-pc-windows-msvc.zip",
-      "hash": "d1c367c07457840c9611bef73367fdc57017f051656d665d697bc5b7d49faaf8"
+      "url": "https://github.com/kryptic-sh/gpur/releases/download/v0.15.0/gpur-v0.15.0-x86_64-pc-windows-msvc.zip",
+      "hash": "6843e18f4c081d004a7479672d54a831d6cb01cc44f4180ba16648ab03b7db56"
     }
   },
   "bin": "gpur.exe",
+  "notes": "Enable PowerShell completions: add 'gpur --completions powershell | Out-String | Invoke-Expression' to your $PROFILE.",
   "checkver": {
     "github": "https://github.com/kryptic-sh/gpur"
   },
