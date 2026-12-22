@@ -1,16 +1,16 @@
 {
-  "version": "0.1.1",
-  "description": "Git-compatible command line built on the grft libraries",
+  "version": "0.2.0",
+  "description": "Git-compatible command-line tool built on the grft libraries",
   "homepage": "https://github.com/kryptic-sh/grft",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/grft/releases/download/v0.1.1/grft-v0.1.1-x86_64-pc-windows-msvc.zip",
-      "hash": "d7f19bb08a9c794b1815910b6f5898ba59326d6b7c5195bec89623d62251cf08"
+      "url": "https://github.com/kryptic-sh/grft/releases/download/v0.2.0/grft-v0.2.0-x86_64-pc-windows-msvc.zip",
+      "hash": "a8051c361ce87e852d84d4615711a82b0f67466fa13ed71c696f2d3b6d491f54"
     }
   },
   "bin": "grft.exe",
-  "notes": "grft is installed as `grft` only, never as `git`, so it never shadows the git on your system. To run it as git, link or alias it yourself.",
+  "notes": "grft is installed as `grft` only, never as `git`, so it never shadows the git on your system. To run it as git, link or alias it yourself. Enable PowerShell completions: add 'grft --completions powershell | Out-String | Invoke-Expression' to your $PROFILE.",
   "checkver": {
     "github": "https://github.com/kryptic-sh/grft"
   },
