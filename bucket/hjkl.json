@@ -1,15 +1,16 @@
 {
-  "version": "0.47.0",
-  "description": "Vim-modal terminal editor: standalone TUI built on the hjkl engine",
-  "homepage": "https://hjkl.kryptic.sh/",
+  "version": "0.48.0",
+  "description": "Vim-modal terminal editor built on the hjkl engine",
+  "homepage": "https://www.kryptic.sh/projects/hjkl/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/hjkl/releases/download/v0.47.0/hjkl-v0.47.0-x86_64-pc-windows-msvc.zip",
-      "hash": "7c18d67ad0b21f64b7f189cefb850bbfa0c67f358c7a0e762bd10446bd070988"
+      "url": "https://github.com/kryptic-sh/hjkl/releases/download/v0.48.0/hjkl-v0.48.0-x86_64-pc-windows-msvc.zip",
+      "hash": "d206cfea6353d474efd66b21ebca18665755a1dbe5c72917ee55177095d5d063"
     }
   },
   "bin": "hjkl.exe",
+  "notes": "Enable PowerShell completions: add 'hjkl --completions powershell | Out-String | Invoke-Expression' to your $PROFILE.",
   "checkver": {
     "github": "https://github.com/kryptic-sh/hjkl"
   },
