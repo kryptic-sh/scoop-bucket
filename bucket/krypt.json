@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Cross-platform, config-driven dotfiles manager",
   "homepage": "https://www.kryptic.sh/projects/krypt/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/krypt/releases/download/v0.8.0/krypt-v0.8.0-x86_64-pc-windows-msvc.zip",
-      "hash": "ce1be1bca75af63c8a61b2d813b048101144e619321667627b9ff65b40392c80"
+      "url": "https://github.com/kryptic-sh/krypt/releases/download/v0.8.1/krypt-v0.8.1-x86_64-pc-windows-msvc.zip",
+      "hash": "0e77a4c6b7109452579348b072c2263b0b9f84a69d6f9a16f42f8c7d4f938882"
     }
   },
   "bin": "krypt.exe",
