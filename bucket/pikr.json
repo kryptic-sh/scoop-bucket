@@ -1,16 +1,17 @@
 {
-  "version": "0.10.5",
-  "description": "Vim-modal application launcher — rofi replacement.",
-  "homepage": "https://github.com/kryptic-sh/pikr",
+  "version": "0.11.0",
+  "description": "Vim-modal picker and launcher, a rofi replacement with hjkl keys",
+  "homepage": "https://www.kryptic.sh/projects/pikr/",
   "license": "MIT",
-  "depends": "nerd-fonts/Hack-NF",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/pikr/releases/download/v0.10.5/pikr-v0.10.5-x86_64-pc-windows-msvc.zip",
-      "hash": "a40b9313773aa2107e94e7a16849088a1741ebd2e86fdac100d5e1005ba060ca"
+      "url": "https://github.com/kryptic-sh/pikr/releases/download/v0.11.0/pikr-v0.11.0-x86_64-pc-windows-msvc.zip",
+      "hash": "72a4ed7e21ba605d6b89d72a5eb2810a103032f5b98e780b690266606ea20ea5"
     }
   },
+  "depends": "nerd-fonts/Hack-NF",
   "bin": "pikr.exe",
+  "notes": "Enable PowerShell completions: add 'pikr --completions powershell | Out-String | Invoke-Expression' to your $PROFILE.",
   "checkver": {
     "github": "https://github.com/kryptic-sh/pikr"
   },
