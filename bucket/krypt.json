@@ -1,15 +1,16 @@
 {
-  "version": "0.7.0",
-  "description": "Cross-platform dotfiles manager. Rust binary. Config-driven.",
-  "homepage": "https://github.com/kryptic-sh/krypt",
+  "version": "0.8.0",
+  "description": "Cross-platform, config-driven dotfiles manager",
+  "homepage": "https://www.kryptic.sh/projects/krypt/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/krypt/releases/download/v0.7.0/krypt-v0.7.0-x86_64-pc-windows-msvc.zip",
-      "hash": "3a35dfcaf80d5d317a8bcec61fd4e986e3b931af301b4da77fce562a6e71f091"
+      "url": "https://github.com/kryptic-sh/krypt/releases/download/v0.8.0/krypt-v0.8.0-x86_64-pc-windows-msvc.zip",
+      "hash": "ce1be1bca75af63c8a61b2d813b048101144e619321667627b9ff65b40392c80"
     }
   },
   "bin": "krypt.exe",
+  "notes": "Enable PowerShell completions: add 'krypt --completions powershell | Out-String | Invoke-Expression' to your $PROFILE.",
   "checkver": {
     "github": "https://github.com/kryptic-sh/krypt"
   },
