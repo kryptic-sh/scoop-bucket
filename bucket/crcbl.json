@@ -1,15 +1,16 @@
 {
-  "version": "0.22.0",
-  "description": "Crucible engine's headless control CLI",
-  "homepage": "https://crcbl.kryptic.sh",
+  "version": "0.23.0",
+  "description": "Headless control CLI for the Crucible game engine",
+  "homepage": "https://www.kryptic.sh/projects/crcbl/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/crcbl/releases/download/v0.22.0/crcbl-v0.22.0-x86_64-pc-windows-msvc.zip",
-      "hash": "5dfa776f2a3df41f0fb489aa8b3742ee7b286e24bc6da72267c45546341a9280"
+      "url": "https://github.com/kryptic-sh/crcbl/releases/download/v0.23.0/crcbl-v0.23.0-x86_64-pc-windows-msvc.zip",
+      "hash": "ffadc84c50b56dbd1f3c620944136173c02634d86c8073c07d54b39187757098"
     }
   },
   "bin": "crcbl.exe",
+  "notes": "Enable PowerShell completions: add 'crcbl --completions powershell | Out-String | Invoke-Expression' to your $PROFILE.",
   "checkver": {
     "github": "https://github.com/kryptic-sh/crcbl"
   },
