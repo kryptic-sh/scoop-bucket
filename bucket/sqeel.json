@@ -1,15 +1,16 @@
 {
-  "version": "0.7.1",
-  "description": "Modal SQL workbench for the terminal",
-  "homepage": "https://sqeel.kryptic.sh/",
+  "version": "0.8.0",
+  "description": "Vim-modal SQL client for the terminal with LSP-aware editing",
+  "homepage": "https://www.kryptic.sh/projects/sqeel/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/sqeel/releases/download/v0.7.1/sqeel-v0.7.1-x86_64-pc-windows-msvc.zip",
-      "hash": "8f1cc21c52cdc2391d59791f10333ca7bc786bc9d1b25eac00aa273285b66412"
+      "url": "https://github.com/kryptic-sh/sqeel/releases/download/v0.8.0/sqeel-v0.8.0-x86_64-pc-windows-msvc.zip",
+      "hash": "919f1fc02a29d671f692c12c2602d3d8f082edffcdb9970020e226a6e6c0b472"
     }
   },
   "bin": "sqeel.exe",
+  "notes": "Enable PowerShell completions: add 'sqeel --completions powershell | Out-String | Invoke-Expression' to your $PROFILE.",
   "checkver": {
     "github": "https://github.com/kryptic-sh/sqeel"
   },
