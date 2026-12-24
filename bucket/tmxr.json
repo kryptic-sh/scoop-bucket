@@ -1,12 +1,12 @@
 {
-  "version": "0.21.1",
+  "version": "0.21.2",
   "description": "Tmux-style terminal multiplexer for Linux, macOS and Windows",
   "homepage": "https://www.kryptic.sh/projects/tmxr/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/tmxr/releases/download/v0.21.1/tmxr-v0.21.1-x86_64-pc-windows-msvc.zip",
-      "hash": "e077b9c76551172248a62a540c8faf2866062102d26c44cb2dc058277ec04c28"
+      "url": "https://github.com/kryptic-sh/tmxr/releases/download/v0.21.2/tmxr-v0.21.2-x86_64-pc-windows-msvc.zip",
+      "hash": "29f62286edf7d92e78e597ad350a537f312a89a74bd8c2fe25e8051c5a8505b7"
     }
   },
   "bin": "tmxr.exe",
