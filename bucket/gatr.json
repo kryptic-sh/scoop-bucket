@@ -1,16 +1,16 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Machine-wide lock that keeps heavy agent work out of performance runs",
   "homepage": "https://www.kryptic.sh/projects/gatr/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.2.0/gatr-v0.2.0-x86_64-pc-windows-msvc.zip",
-      "hash": "fe7dc3ece714a8b95430bcf01b7dcbd2ee42b82e4157cef727d013932ebdb6a1"
+      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.3.0/gatr-v0.3.0-x86_64-pc-windows-msvc.zip",
+      "hash": "7bd64831c8e9130427c8b17c2a91cf5977ede19ad46b04f0d1942fbaef80f7ef"
     },
     "arm64": {
-      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.2.0/gatr-v0.2.0-aarch64-pc-windows-msvc.zip",
-      "hash": "95f25c27df1ed9f929d5e36529cafe9d8de34a827ee0194d54bd0373911138cf"
+      "url": "https://github.com/kryptic-sh/gatr/releases/download/v0.3.0/gatr-v0.3.0-aarch64-pc-windows-msvc.zip",
+      "hash": "3085475d71c46c4909489ee3309eaf71b0b61658efcc4321540cd4df95486995"
     }
   },
   "bin": "gatr.exe",
