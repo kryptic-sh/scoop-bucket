@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Vim-modal SQL client for the terminal with LSP-aware editing",
   "homepage": "https://www.kryptic.sh/projects/sqeel/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/sqeel/releases/download/v0.9.0/sqeel-v0.9.0-x86_64-pc-windows-msvc.zip",
-      "hash": "1156bb617d756eaf77fca48b4cd97e1a951f826309a6e7f10d84d1b47b5a84a6"
+      "url": "https://github.com/kryptic-sh/sqeel/releases/download/v0.9.1/sqeel-v0.9.1-x86_64-pc-windows-msvc.zip",
+      "hash": "adf96d965919537240fcc750d6630dd186eb0fbe00242ffa387e893dca59b769"
     }
   },
   "bin": "sqeel.exe",
