@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Desktop status bar for Linux (Wayland), Windows and macOS",
   "homepage": "https://github.com/kryptic-sh/lyr",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/lyr/releases/download/v0.8.0/lyr-v0.8.0-x86_64-pc-windows-msvc.zip",
-      "hash": "8fa0be66da926359f4ace105241cf90e87ab0f3901645e1cdd42b54949d7b900"
+      "url": "https://github.com/kryptic-sh/lyr/releases/download/v0.8.1/lyr-v0.8.1-x86_64-pc-windows-msvc.zip",
+      "hash": "48c790dd3c9a8a7c41c7815216748d078d32f0b389974b08f9fca1e2772b6e00"
     }
   },
   "depends": "nerd-fonts/Hack-NF-Propo",
