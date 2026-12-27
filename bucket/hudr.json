@@ -1,12 +1,12 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Fast, zero-fork, cross-platform statusline renderer for LLM tools",
   "homepage": "https://www.kryptic.sh/projects/hudr/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/hudr/releases/download/v0.7.1/hudr-v0.7.1-x86_64-pc-windows-msvc.zip",
-      "hash": "15015517cba2c69b06cbeac3c487f71b1f416e979f24e700c324fdecbd95017e"
+      "url": "https://github.com/kryptic-sh/hudr/releases/download/v0.7.2/hudr-v0.7.2-x86_64-pc-windows-msvc.zip",
+      "hash": "f30df2b4b9d424306ebf20e1dcf5d49f9e5f607dd1d2765872602dc66ac75d88"
     }
   },
   "bin": "hudr.exe",
