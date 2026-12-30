@@ -1,12 +1,12 @@
 {
-  "version": "0.50.0",
+  "version": "0.50.1",
   "description": "Vim-modal terminal editor built on the hjkl engine",
   "homepage": "https://www.kryptic.sh/projects/hjkl/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/hjkl/releases/download/v0.50.0/hjkl-v0.50.0-x86_64-pc-windows-msvc.zip",
-      "hash": "d88a6e081aeb364cbcf5678b88d6432c2ed65a54c2a53a01a46882c2610f35ec"
+      "url": "https://github.com/kryptic-sh/hjkl/releases/download/v0.50.1/hjkl-v0.50.1-x86_64-pc-windows-msvc.zip",
+      "hash": "55612b954b490844f07d05952a651ae70e183ef4ca5f224e32d8c915427a805d"
     }
   },
   "bin": "hjkl.exe",
