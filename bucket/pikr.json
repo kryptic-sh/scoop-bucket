@@ -1,12 +1,12 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "Vim-modal picker and launcher, a rofi replacement with hjkl keys",
   "homepage": "https://www.kryptic.sh/projects/pikr/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/kryptic-sh/pikr/releases/download/v0.11.0/pikr-v0.11.0-x86_64-pc-windows-msvc.zip",
-      "hash": "72a4ed7e21ba605d6b89d72a5eb2810a103032f5b98e780b690266606ea20ea5"
+      "url": "https://github.com/kryptic-sh/pikr/releases/download/v0.12.0/pikr-v0.12.0-x86_64-pc-windows-msvc.zip",
+      "hash": "a509657b9d881726c9260c65a4d6ae5271e7cac1e8ca3e9604513bfcc7928082"
     }
   },
   "depends": "nerd-fonts/Hack-NF",
